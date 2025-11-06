@@ -1,0 +1,309 @@
+<!DOCTYPE html>
+<html>
+
+<head>
+    <title>GU-其他</title>
+
+    <link rel="stylesheet" href="https://necolas.github.io/normalize.css/">
+    <link rel="stylesheet" href="other.css">
+
+
+
+
+</head>
+
+<body>
+
+
+    <header class="nav-bar">
+        <a href="../index.html">
+            <img src="img/logo.png" alt="logo" class="nav-icon left">
+        </a>
+
+        <nav class="nav-links">
+            <a href="../woman/woman.html" target="_blank">女裝</a>
+            <a href="../man\man.html" target="_blank">男裝</a>
+            <a href="../kid\kid.html" target="_blank">童裝</a>
+            <a href="other.html">其他</a>
+        </nav>
+
+        <div class="nav-right">
+            <img src="img/like.png" alt="search" class="nav-icon">
+            <img src="img/car.png" alt="cart" class="nav-icon">
+        </div>
+    </header>
+
+    <video src="img\gu-video1.mp4" autoplay loop></video>
+
+    <div class="inside-body">
+        <!--------------------------------------回到頁面頂部按鈕區-------------------------------------------->
+        <button id="backToTopBtn" title="回到頁面頂部">▲</button>
+
+        <script>
+            // JavaScript 邏輯
+            const backToTopBtn = document.getElementById("backToTopBtn");
+
+            // 1. 處理按鈕的顯示/隱藏
+            window.onscroll = function () {
+                // 當捲動超過 100 像素時顯示按鈕
+                if (document.body.scrollTop > 100 || document.documentElement.scrollTop > 100) {
+                    backToTopBtn.style.display = "block";
+                } else {
+                    backToTopBtn.style.display = "none";
+                }
+            };
+
+            // 2. 處理點擊按鈕後的捲動效果
+            backToTopBtn.addEventListener("click", function () {
+                window.scrollTo({
+                    top: 0,
+                    behavior: "smooth" // 平滑捲動
+                });
+            });
+        </script>
+        <!--------------------------------------回到頁面頂部按鈕區-------------------------------------------->
+
+
+        <!--------------------------------------跳轉按鈕區-------------------------------------------->
+        <nav>
+            <button id="button-hair" class="button">
+                <h2>髮飾</h2>
+            </button>
+            <button id="button-accessories" class="button">
+                <h2>飾品</h2>
+            </button>
+            <button id="button-bags" class="button">
+                <h2>包包</h2>
+            </button>
+            <button id="button-belt" class="button">
+                <h2>腰帶</h2>
+            </button>
+        </nav>
+        <!--------------------------------------跳轉按鈕區-------------------------------------------->
+<!--------------------------------------------------商品區------------------------------------------------>
+        <section id="hair-accessories">
+            <h2>髮飾</h2>
+
+            <div class="content-of-all">
+
+                <div class="content-inside">
+
+                    <img class="content-inside-pic" src="img\01.jpg" alt="緞面蝴蝶結髮夾2件組">
+                    <div class="content-inside-p">
+                        <p class="content-inside-p1">緞面蝴蝶結髮夾2件組</p>
+                        <p class="content-inside-p2">NT$100</p>
+                    </div>
+                </div>
+
+                <div class="content-inside">
+
+                    <img class="content-inside-pic" src="img\02.jpg" alt="絲絨蝴蝶結髮夾4件裝">
+                    <div class="content-inside-p">
+                        <p class="content-inside-p1">絲絨蝴蝶結髮夾4件裝</p>
+                        <p class="content-inside-p2">NT$100</p>
+                    </div>
+
+                </div>
+
+                <div class="content-inside">
+
+                    <img class="content-inside-pic" src="img\03.jpg" alt="波浪設計髮夾2件組">
+                    <div class="content-inside-p">
+                        <p class="content-inside-p1">波浪設計髮夾2件組</p>
+                        <p class="content-inside-p2">NT$100</p>
+                    </div>
+                </div>
+
+                <div class="content-inside">
+
+                    <img class="content-inside-pic" src="img\04.jpg" alt="迷你髮夾6件組">
+                    <div class="content-inside-p">
+                        <p class="content-inside-p1">迷你髮夾6件組</p>
+                        <p class="content-inside-p2">NT$100</p>
+                    </div>
+
+                </div>
+            </div>
+        </section>
+
+        <section id="accessories">
+            <h2>飾品</h2>
+
+            <div class="content-of-all">
+
+                <div class="content-inside">
+
+                    <img class="content-inside-pic" src="img\05.jpg" alt="細綁帶蝴蝶結頸鍊">
+                    <div class="content-inside-p">
+                        <p class="content-inside-p1">細綁帶蝴蝶結頸鍊</p>
+                        <p class="content-inside-p2">NT$190</p>
+                    </div>
+                </div>
+
+                <div class="content-inside">
+
+                    <img class="content-inside-pic" src="img\06.jpg" alt="金屬戒指5件組">
+                    <div class="content-inside-p">
+                        <p class="content-inside-p1">金屬戒指5件組</p>
+                        <p class="content-inside-p2">NT$190</p>
+                    </div>
+                </div>
+
+                <div class="content-inside">
+
+                    <img class="content-inside-pic" src="img\07.jpg" alt="鍊條手鏈">
+                    <div class="content-inside-p">
+                        <p class="content-inside-p1">鍊條手鏈</p>
+                        <p class="content-inside-p2">NT$190</p>
+                    </div>
+                </div>
+
+                <div class="content-inside">
+
+                    <img class="content-inside-pic" src="img\08.jpg" alt="蝴蝶結耳環">
+                    <div class="content-inside-p">
+                        <p class="content-inside-p1">蝴蝶結耳環</p>
+                        <p class="content-inside-p2">NT$190</p>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <section id="bags">
+            <h2>包包</h2>
+
+            <div class="content-of-all">
+
+                <div class="content-inside">
+
+                    <img class="content-inside-pic" src="img\09.jpg" alt="水餃包">
+                    <div class="content-inside-p">
+                        <p class="content-inside-p1">水餃包</p>
+                        <p class="content-inside-p2">NT$690</p>
+                    </div>
+                </div>
+
+                <div class="content-inside">
+
+                    <img class="content-inside-pic" src="img\10.jpg" alt="新月包">
+                    <div class="content-inside-p">
+                        <p class="content-inside-p1">新月包</p>
+                        <p class="content-inside-p2">NT$790</p>
+                    </div>
+                </div>
+
+                <div class="content-inside">
+
+                    <img class="content-inside-pic" src="img\11.jpg" alt="肩背包">
+                    <div class="content-inside-p">
+                        <p class="content-inside-p1">肩背包</p>
+                        <p class="content-inside-p2">NT$790</p>
+                    </div>
+                </div>
+
+                <div class="content-inside">
+
+                    <img class="content-inside-pic" src="img\12.jpg" alt="波士頓包 ">
+                    <div class="content-inside-p">
+                        <p class="content-inside-p1">方形肩背包</p>
+                        <p class="content-inside-p2">NT$390</p>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <section id="belt">
+            <h2>腰帶</h2>
+
+            <div class="content-of-all">
+
+                <div class="content-inside">
+
+                    <img class="content-inside-pic" src="img\13.jpg" alt="雙金屬環腰帶">
+                    <div class="content-inside-p">
+                        <p class="content-inside-p1">雙金屬環腰帶</p>
+                        <p class="content-inside-p2">NT$290</p>
+                    </div>
+
+                </div>
+
+                <div class="content-inside">
+
+                    <img class="content-inside-pic" src="img\14.jpg" alt="雙扣眼腰帶">
+                    <div class="content-inside-p">
+                        <p class="content-inside-p1">雙扣眼腰帶</p>
+                        <p class="content-inside-p2">NT$290</p>
+                    </div>
+
+                </div>
+
+                <div class="content-inside">
+
+                    <img class="content-inside-pic" src="img\15.jpg" alt="雙面扣環腰帶">
+                    <div class="content-inside-p">
+                        <p class="content-inside-p1">雙面扣環腰帶</p>
+                        <p class="content-inside-p2">NT$290</p>
+                    </div>
+                </div>
+
+                <div class="content-inside">
+
+                    <img class="content-inside-pic" src="img\16.jpg" alt="心型扣環腰帶">
+                    <div class="content-inside-p">
+                        <p class="content-inside-p1">心型扣環腰帶</p>
+                        
+                        <p class="content-inside-p2">NT$290</p>
+                    </div>
+
+                </div>
+            </div>
+        </section>
+<!--------------------------------------------------商品區------------------------------------------------>
+
+<!--------------------------------------跳轉按鈕區-------------------------------------------->
+
+        <script>
+            function setupSmoothScroll(buttonId, targetId) {
+                const button = document.getElementById(buttonId);
+                const targetSection = document.getElementById(targetId);
+
+                if (button && targetSection) {
+                    button.addEventListener("click", function () {
+                        targetSection.scrollIntoView({
+                            behavior: "smooth",
+                            block: "start"
+                        });
+                    });
+                }
+            }
+
+            // 設定髮飾按鈕
+            setupSmoothScroll("button-hair", "hair-accessories");
+
+            // 設定服飾按鈕
+            setupSmoothScroll("button-accessories", "accessories");
+
+            // 設定髮飾按鈕
+            setupSmoothScroll("button-bags", "bags");
+
+            // 設定髮飾按鈕
+            setupSmoothScroll("button-belt", "belt");
+        </script>
+
+<!--------------------------------------跳轉按鈕區-------------------------------------------->
+    </div>
+
+    <footer class="footer">
+        <h2>享受時尚，自由穿搭</h2>
+        <div>
+            <img src="img\gu-ig.png" alt="gu-ig" class="qrcode">
+            <img src="img\gu-fb.png" alt="gu-ig" class="qrcode">
+
+        </div>
+    </footer>
+
+
+
+</body>
+
+</html>
