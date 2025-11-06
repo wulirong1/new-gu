@@ -1,0 +1,177 @@
+html {
+    background-color: #DFDDD7;
+}
+
+body {
+  margin: 0;
+  background-color: #DFDDD7;
+  font-family: "Noto Sans TC", sans-serif;
+ 
+}
+
+
+/* === 主導覽列 === */
+.nav-bar {
+  position: fixed;
+  top: 10px;
+  left: 50%;
+  transform: translateX(-50%);
+  width: 100%;
+  max-width: 1286px;
+  background: rgba(255, 255, 255, 0.8);
+  backdrop-filter: blur(10px);
+  border-radius: 50px;
+  display: flex;
+  align-items: center;
+  padding: 12px 20px;
+  box-shadow: 0 2px 8px rgba(0, 0, 0, 0.1);
+  z-index: 1000;
+ justify-content: space-between;
+}
+
+/* === 導覽連結 === */
+.nav-links {
+  /*flex-grow: 1;*/
+  display: flex;
+  gap: 120px;
+  justify-content: flex-end;   /* ✅ 讓文字排到右邊 */
+  align-items: center;
+    /* 增加一些左邊距，確保連結不會跟左邊的 Logo 靠太近 */
+  margin-left: 40px; 
+  /* 增加一些右邊距，確保連結不會跟右邊的 icon 靠太近 */
+  padding-right: 80px; 
+
+}
+
+.nav-links a {
+  color: #111;
+  text-decoration: none;
+  font-size: 21px;
+  font-weight: 500;
+  transition: 0.3s;
+}
+
+.nav-links a:hover {
+  color: #666;
+}
+
+/* === icon === */
+.nav-icon {
+  width: 30px;
+  height: 30px;
+  border-radius: 3px;
+ 
+  object-fit: fit;
+}
+
+.nav-right {
+  justify-content: flex-end;
+  display: flex;
+  gap: 20px;
+}
+
+h2{
+    display: flex;
+    justify-content: center;
+   
+}
+
+/*--------------------------------------footer--------------------------------------------*/
+.qrcode {
+    width: 100px;
+    height: 102px;
+}
+
+.footer{
+    display: flex;
+    height: 170px;
+    background-color: #F8F8F8;
+    justify-content:space-around;
+    align-items: center;
+    padding-right: 24px;
+    padding-bottom: 0;
+    margin-top: 60px;
+}
+/*--------------------------------------footer--------------------------------------------*/
+
+
+/*--------------------------------------回到頁面頂部按鈕區--------------------------------------------*/
+#backToTopBtn {
+    position: fixed;
+    bottom: 20px;
+    /* 距離底部 20 像素 */
+    left: 50%;
+    transform: translateX(-50%);
+    /* 水平置中 */
+
+    /* 樣式設定 */
+    display: none;
+    /* 預設隱藏 */
+    width: 50px;
+    height: 50px;
+    border: none;
+    outline: none;
+
+    color: rgb(1, 1, 12);
+    cursor: pointer;
+    padding: 10px;
+    border-radius: 50%;
+    /* 圓形按鈕 */
+    font-size: 24px;
+    line-height: 30px;
+    /* 使文字垂直置中 */
+    z-index: 999;
+    transition: background-color 0.3s;
+}
+
+#backToTopBtn:hover {
+    background-color: #535456;
+}
+
+/*--------------------------------------回到頁面頂部按鈕區--------------------------------------------*/
+
+/*----------------------------------------------圖片區----------------------------------------------------*/
+.content{
+  margin-top: 50px;
+}
+
+.pic-out{
+  width: 1286px;
+  display: flex;
+  justify-content: center ;
+  margin: 0 auto;
+  
+}
+
+.pic-inside{
+  width: 428px; 
+  height: 594px;
+}
+
+.content-a{
+  color: #111;
+  text-decoration: none;
+  font-size: 21px;
+  font-weight: 500;
+  transition: 0.3s;
+}
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
